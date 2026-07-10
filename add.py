@@ -1,0 +1,15 @@
+mark = []
+m1=input("1")
+mark.append(m1)
+m2=input("2")
+mark.append(m2)
+m3=input("3")
+mark.append(m3)
+m4=input("4")
+mark.append(m4)
+m5=input("5")
+mark.append(m5)
+m6=input("6")
+mark.append(m6)
+
+print(mark)
